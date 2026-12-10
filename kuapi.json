@@ -312,7 +312,7 @@
     "hideTaibiaoPng": false,
     
     "#105": "右上角台标图片路径：同 loginPng（本地/网络/脚本）；app 会先读磁盘缓存再后台刷新，避免每次闪默认图",
-    "TaibiaoPng": "http://zhong.wuaze.com/kutv/taibiao3.png",
+    "TaibiaoPng": "https://raw.githubusercontent.com/zhong987456-hub/kutv/refs/heads/main/image-5.png",
         
     "#106": "跑马文字大小，单位sp，建议范围10-50",
     "PaomaTextSize": 20
